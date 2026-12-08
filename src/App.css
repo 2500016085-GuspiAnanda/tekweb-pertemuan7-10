@@ -1,0 +1,153 @@
+/* ===== PROFIL (latihan lama) ===== */
+.profil-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+}
+
+.profil-header {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #0b29ae 0%, #764ba2 100%);
+  color: white;
+  border-radius: 12px 12px 0 0;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.nim {
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+.profil-info,
+.profil-hobi {
+  padding: 1.5rem;
+  background: white;
+  border: 1px solid #e2e8f0;
+}
+
+.profil-hobi {
+  border-radius: 0 0 12px 12px;
+}
+
+.profil-container h2 {
+  color: #4a5568;
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+}
+
+.profil-info table {
+  width: 100%;
+}
+
+.profil-info td {
+  padding: 0.4rem 0;
+}
+
+.profil-hobi ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.profil-hobi li {
+  background: #edf2f7;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* ===== LATIHAN ===== */
+
+/* pembungkus utama */
+.latihan {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  text-align: left;            /* menimpa text-align:center dari #root */
+  font-family: Arial, sans-serif;
+}
+
+.latihan h1 {
+  font-size: 2rem;             /* menimpa h1 56px dari index.css */
+  text-align: center;
+  color: #4c51bf;
+}
+
+.latihan h2 {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.latihan p {
+  margin: 0.3rem 0;            /* menimpa p margin:0 dari index.css */
+}
+
+/* setiap section jadi kartu */
+.kartu {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* status */
+.lulus {
+  color: #2f855a;
+  font-weight: bold;
+}
+
+.tidak-lulus {
+  color: #c53030;
+  font-weight: bold;
+}
+
+.nilai-a {
+  background: #fefcbf;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+/* tabel */
+.tabel {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabel th,
+.tabel td {
+  border: 1px solid #3b82df;
+  padding: 8px 12px;
+}
+
+.tabel th {
+  background: #667eea;
+  color: white;
+}
+
+.tabel tbody tr:hover {
+  background: #f7fafc;         /* baris berubah warna saat disorot mouse */
+}
+
+.baris-gagal {
+  background: #fff5f5;         /* baris yang nilainya < 60 */
+}
