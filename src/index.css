@@ -46,3 +46,12 @@
     transition: none !important;
   }
 }
+
+/* ===== Latihan JSX (Langkah 5) =====
+   Tailwind preflight menghapus border tabel & ukuran heading,
+   jadi dikembalikan khusus di dalam .latihan */
+.latihan h1 { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+.latihan h2 { font-size: 1.4rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }
+.latihan p { margin: 0.4rem 0; }
+.latihan table, .latihan th, .latihan td { border: 1px solid #333; }
+.latihan th { background: #eee; }
